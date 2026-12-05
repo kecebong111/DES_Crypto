@@ -1,3 +1,12 @@
+# Members
+Mazaya Nurina
+25/554758/PA/23236
+Kayyisah Ajda
+25/558763/PA/23486
+Naomi Shakila Isbono
+25/559065/PA/23502
+Rameyza Charisa Putri Primantoko 25/569972/PA/24024
+Aditya Rahman 25/554909/PA/23248
 # DES Explorer
 
 DES Explorer is a web application for studying the Data Encryption Standard (DES). It implements one-block encryption, decryption, and the complete 16-round key schedule without using a cryptography library.
